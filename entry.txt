@@ -1,0 +1,1 @@
+It's Friday, the tests pass, and nothing bad has ever happened on a Friday deploy. Ship it.
